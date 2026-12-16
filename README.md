@@ -24,7 +24,7 @@ Short first steps. You need a computer.
 | 2 | Git and GitHub | Coming soon |
 | 3 | Web pages (HTML and CSS) | Coming soon |
 | 4 | JavaScript | Coming soon |
-| 5 | Python | Coming soon |
+| 5 | [Python](05-python/README.md) | Ready |
 | 6 | Roblox (Luau) | Coming soon |
 | 7 | Databases and backends | Coming soon |
 | 8 | Security and safe habits | Coming soon |
