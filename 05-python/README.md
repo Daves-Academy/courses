@@ -2,18 +2,20 @@
 
 From your first line to your own project. No experience needed. You need a computer with Python 3.
 
-1. [Hello, Python](01-hello.md)
-2. [Variables and input](02-variables.md)
-3. [Numbers](03-numbers.md)
-4. [Making decisions](04-decisions.md)
+1. [Hello, Python](01-hello-python.md)
+2. [Variables and input](02-variables-and-input.md)
+3. [Numbers and maths](03-numbers-and-maths.md)
+4. [Making decisions](04-making-decisions.md)
 5. [Loops](05-loops.md)
 6. [Lists](06-lists.md)
 7. [Functions](07-functions.md)
-8. [Dictionaries](08-dictionaries.md)
-9. [Fixing errors](09-errors.md)
-10. [Saving to files](10-files.md)
-11. [Using modules](11-modules.md)
-12. [Classes and objects](12-classes.md)
-13. [Final project](13-final-project.md)
+8. [Dictionaries and tuples](08-dictionaries-and-tuples.md)
+9. [Working with text](09-working-with-text.md)
+10. [Handling errors](10-handling-errors.md)
+11. [Saving to files](11-saving-to-files.md)
+12. [Modules and random numbers](12-modules-and-random-numbers.md)
+13. [Classes and objects](13-classes-and-objects.md)
+14. [Debugging and testing](14-debugging-and-testing.md)
+15. [Final project](15-final-project.md)
 
-Type the code yourself rather than copying it. You'll learn faster.
+Type code yourself rather than copying it. You'll learn faster. Each lesson has practice and a short quiz.
