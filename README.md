@@ -20,14 +20,14 @@ Short first steps. You need a computer.
 
 | # | Course | Status |
 |---|---|---|
-| 1 | Computer and coding basics | Ready |
-| 2 | Git and GitHub | Coming soon |
-| 3 | Web pages (HTML and CSS) | Coming soon |
-| 4 | JavaScript | Coming soon |
+| 1 | [Computer and coding basics](01-computer-and-coding-basics/README.md) | Ready |
+| 2 | [Git and GitHub](02-git-and-github/README.md) | Ready |
+| 3 | [Web pages (HTML and CSS)](03-web-pages/README.md) | Ready |
+| 4 | [JavaScript](04-javascript/README.md) | Ready |
 | 5 | [Python](05-python/README.md) | Ready |
-| 6 | Roblox (Luau) | Coming soon |
-| 7 | Databases and backends | Coming soon |
-| 8 | Security and safe habits | Coming soon |
-| 9 | Final project | Coming soon |
+| 6 | [Roblox (Luau)](06-roblox-luau/README.md) | Ready |
+| 7 | [Databases and backends](07-databases-and-backends/README.md) | Ready |
+| 8 | [Security and safe habits](08-security-and-safe-habits/README.md) | Ready |
+| 9 | [Final project](09-final-project/README.md) | Ready |
 
 Each lesson has three tasks: **Start here**, **Build it** and **Challenge**. Do as many as you like.
