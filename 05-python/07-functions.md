@@ -1,13 +1,5 @@
 # Lesson 7: Functions
 
-## What you'll learn
-- Define and call your own functions.
-- Use parameters, return values and default values.
-- Understand local variables.
-- Write functions that do one job well.
-
-## Learn
-
 A **function** is a named set of instructions you can use again and again. You've already used some, such as `print` and `len`.
 
 #### Defining and calling
@@ -81,25 +73,25 @@ def is_even(number):
     return number % 2 == 0
 ```
 
-## Common mistakes
+## Watch out
 - Forgetting the brackets when calling: `say_hello` does nothing, `say_hello()` runs it.
 - Using `print` where you meant `return`, then getting `None` when you try to use the result.
 - Expecting a variable made inside a function to exist outside it.
 - Putting code after `return`. It never runs.
 
-## Practice
-Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try each one yourself before you look for help.
+## Try these
 
-1. [S] Write `say_hello()` and call it three times.
-2. [S] Write `greet(name)` and greet two different people.
-3. [B] Write `double(number)` that returns twice the number.
-4. [B] Write `is_even(number)` that returns `True` or `False`.
-5. [B] Write `average(a, b, c)` and use it on three numbers.
-6. [C] Write `bigger(a, b)` that returns the larger number without using `max`.
-7. [C] Write `count_vowels(text)` that returns how many vowels the text has.
-8. [C] Write `is_prime(n)` and use it to print all prime numbers up to 50.
+1. (easy) Write `say_hello()` and call it three times.
+2. (easy) Write `greet(name)` and greet two different people.
+3. (medium) Write `double(number)` that returns twice the number.
+4. (medium) Write `is_even(number)` that returns `True` or `False`.
+5. (medium) Write `average(a, b, c)` and use it on three numbers.
+6. (hard) Write `bigger(a, b)` that returns the larger number without using `max`.
+7. (hard) Write `count_vowels(text)` that returns how many vowels the text has.
+8. (hard) Write `is_prime(n)` and use it to print all prime numbers up to 50.
 
-## Quick check
+## Check yourself
+
 1. What does `return` do?
 2. What does a function without `return` give back?
 3. What is a parameter?
@@ -114,4 +106,7 @@ Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try e
 
 </details>
 
-Next: [Dictionaries and tuples](08-dictionaries-and-tuples.md)
+---
+Previous: [Lists](06-lists.md) | [Back to the course](README.md) | Next: [Dictionaries and tuples](08-dictionaries-and-tuples.md)
+
+Found a mistake, or something that isn't clear? [Tell us](https://github.com/Daves-Academy/courses/issues).

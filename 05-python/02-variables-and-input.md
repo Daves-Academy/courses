@@ -1,13 +1,5 @@
 # Lesson 2: Variables and input
 
-## What you'll learn
-- Store values in variables and choose good names.
-- Ask the user questions with `input`.
-- Build text with f-strings.
-- Understand that `input` always gives text.
-
-## Learn
-
 A **variable** is a name for a value, like a labelled box. You create one with `=`, which means "store this".
 
 ```python
@@ -60,25 +52,25 @@ print(text.upper())
 print(len("hello"))
 ```
 
-## Common mistakes
+## Watch out
 - Writing `5 = x`. The name goes on the left: `x = 5`.
 - Forgetting the quotes round text: `name = Sam` makes Python look for a variable called Sam.
 - Using a name with a space, like `my name`. Use `my_name`.
 - Expecting `text.strip()` to change `text`. It gives back a new value, so store it: `text = text.strip()`.
 
-## Practice
-Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try each one yourself before you look for help.
+## Try these
 
-1. [S] Make variables for your name and age, then print them.
-2. [S] Ask the user their name and greet them using an f-string.
-3. [B] Ask for an animal and a food. Print a silly sentence that uses both.
-4. [B] Ask for a name, then print it three ways: as typed, in capitals and with `len` to show how many characters it has.
-5. [B] Use `strip` and `title` so that typing `  mARy  ` shows `Mary`.
-6. [C] Make a variable called `lives` set to 3. Reduce it by one, three times in separate lines, printing it after each.
-7. [C] Print a "name tag": the name inside a box made of `-` and `|`, using `len` and `"-" * number` so the box fits any name.
-8. [C] Swap two variables `a` and `b` so `a` holds b's value and the reverse. Try it using a third variable.
+1. (easy) Make variables for your name and age, then print them.
+2. (easy) Ask the user their name and greet them using an f-string.
+3. (medium) Ask for an animal and a food. Print a silly sentence that uses both.
+4. (medium) Ask for a name, then print it three ways: as typed, in capitals and with `len` to show how many characters it has.
+5. (medium) Use `strip` and `title` so that typing `  mARy  ` shows `Mary`.
+6. (hard) Make a variable called `lives` set to 3. Reduce it by one, three times in separate lines, printing it after each.
+7. (hard) Print a "name tag": the name inside a box made of `-` and `|`, using `len` and `"-" * number` so the box fits any name.
+8. (hard) Swap two variables `a` and `b` so `a` holds b's value and the reverse. Try it using a third variable.
 
-## Quick check
+## Check yourself
+
 1. What does `x = 5` do?
 2. What type of value does `input` return?
 3. Why does `name = Sam` cause an error?
@@ -93,4 +85,7 @@ Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try e
 
 </details>
 
-Next: [Numbers and maths](03-numbers-and-maths.md)
+---
+Previous: [Hello, Python](01-hello-python.md) | [Back to the course](README.md) | Next: [Numbers and maths](03-numbers-and-maths.md)
+
+Found a mistake, or something that isn't clear? [Tell us](https://github.com/Daves-Academy/courses/issues).

@@ -1,17 +1,9 @@
 # Lesson 1: Hello, Python
 
-## What you'll learn
-- Install Python and run a program.
-- Use `print` to show text and numbers.
-- Read an error message and fix it.
-- Write comments so people understand your code.
-
-## Learn
-
 **Python** is a programming language. A **program** is a list of instructions that the computer follows from top to bottom, one at a time, exactly as written. Python is popular because it reads almost like English, so it's a good first language. It's used for games, websites, data and automation.
 
 #### Setting up
-1. Download Python 3 from [python.org](https://www.python.org/downloads/). On Windows, tick **Add python.exe to PATH** in the installer.
+1. Get Python 3 from [python.org](https://www.python.org/downloads/). On Windows this now installs the **Python install manager** (also in the Microsoft Store). Follow its questions, and say yes if it offers to add Python to your PATH. Older installers have an **Add python.exe to PATH** box: tick it. IDLE comes with Python.
 2. Open **IDLE**, which came with it. Choose **File**, then **New File**, and save it as `lesson1.py`.
 3. Type your code, then press `F5` to run it. The result appears in the other window, called the **shell**.
 
@@ -62,24 +54,24 @@ SyntaxError: unterminated string literal (detected at line 1)
 ```
 This one says the text was never closed. You forgot the second quote mark.
 
-## Common mistakes
+## Watch out
 - Forgetting the closing quote or bracket. Every opening one needs a partner.
 - Writing `Print` with a capital letter. Python cares about capitals: it must be `print`.
 - Using curly "smart" quotes from a document. Use straight quotes `"`.
 
-## Practice
-Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try each one yourself before you look for help.
+## Try these
 
-1. [S] Run the first example. Then change the text and run it again.
-2. [S] Print your nickname and your favourite food on two lines.
-3. [B] Print a small picture using at least five `print` lines (a house or a face made of symbols).
-4. [B] Print `5 * 4` as a sum, and print `"5 * 4"` as text. Write one sentence on why they differ.
-5. [B] Print one sentence that contains both a double quote and an apostrophe, such as: She said "it's mine".
-6. [C] Use a single `print` and `\n` to show three lines.
-7. [C] Make an error on purpose by deleting a closing bracket. Read the message, then fix it.
-8. [C] Find out what `print("a", "b", sep="-")` does, then use `end=""` to print two `print` calls on the same line.
+1. (easy) Run the first example. Then change the text and run it again.
+2. (easy) Print your nickname and your favourite food on two lines.
+3. (medium) Print a small picture using at least five `print` lines (a house or a face made of symbols).
+4. (medium) Print `5 * 4` as a sum, and print `"5 * 4"` as text. Write one sentence on why they differ.
+5. (medium) Print one sentence that contains both a double quote and an apostrophe, such as: She said "it's mine".
+6. (hard) Use a single `print` and `\n` to show three lines.
+7. (hard) Make an error on purpose by deleting a closing bracket. Read the message, then fix it.
+8. (hard) Find out what `print("a", "b", sep="-")` does, then use `end=""` to print two `print` calls on the same line.
 
-## Quick check
+## Check yourself
+
 1. What does `print(3 + 4)` show?
 2. What does `print("3 + 4")` show?
 3. Which character starts a comment?
@@ -94,4 +86,7 @@ Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try e
 
 </details>
 
-Next: [Variables and input](02-variables-and-input.md)
+---
+[Back to the course](README.md) | Next: [Variables and input](02-variables-and-input.md)
+
+Found a mistake, or something that isn't clear? [Tell us](https://github.com/Daves-Academy/courses/issues).

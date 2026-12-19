@@ -1,15 +1,25 @@
 # Course 3: Web pages (HTML and CSS)
 
-Build a page, style it, make it work on phones and put it online. You need a text editor and a browser.
+Build a page, style it, make it work on every screen and put it online. You need a text editor and a browser.
 
-1. [Your first page](01-your-first-page.md)
-2. [Text and links](02-text-and-links.md)
-3. [Pictures](03-pictures.md)
-4. [Your first CSS](04-your-first-css.md)
-5. [The box model](05-the-box-model.md)
-6. [Layout with flexbox](06-layout-with-flexbox.md)
-7. [Works on phones](07-works-on-phones.md)
-8. [Forms](08-forms.md)
-9. [Putting it online](09-putting-it-online.md)
+**Before you start:** Course 1.
 
-Type things yourself rather than copying. You'll learn faster.
+**You need:** A text editor such as VS Code, and a browser.
+
+**How long:** about 8 hours, at roughly 45 minutes a lesson. Go at your own speed.
+
+**Stuck?** Read [how to use these courses](../START-HERE.md) and the [glossary](../GLOSSARY.md).
+
+## Lessons
+
+1. [Your first web page](01-your-first-web-page.md)
+2. [Text, lists and links](02-text-lists-and-links.md)
+3. [Pictures and media](03-pictures-and-media.md)
+4. [Page structure](04-page-structure.md)
+5. [Your first CSS](05-your-first-css.md)
+6. [The box model](06-the-box-model.md)
+7. [Layout with flexbox and grid](07-layout-with-flexbox-and-grid.md)
+8. [Pages that work on every screen](08-pages-that-work-on-every-screen.md)
+9. [Forms and accessibility](09-forms-and-accessibility.md)
+10. [Putting it online and the final project](10-putting-it-online-and-the-final-project.md)
+

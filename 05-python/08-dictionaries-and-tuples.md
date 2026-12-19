@@ -1,13 +1,5 @@
 # Lesson 8: Dictionaries and tuples
 
-## What you'll learn
-- Store key and value pairs in a dictionary.
-- Add, change, remove and look up entries.
-- Loop through a dictionary.
-- Use tuples and sets.
-
-## Learn
-
 A **dictionary** stores pairs. You look things up by a **key** instead of a position.
 
 ```python
@@ -68,25 +60,25 @@ unique = set([3, 1, 3, 2, 1])
 print(unique)
 ```
 
-## Common mistakes
+## Watch out
 - Using a key that isn't in the dictionary. Use `.get(key)` or check `key in d`.
 - Relying on position to find things in a dictionary. Use keys.
 - Writing `{}` and expecting a set. It makes an empty dictionary; use `set()`.
 - Trying to change a tuple. They can't be changed.
 
-## Practice
-Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try each one yourself before you look for help.
+## Try these
 
-1. [S] Make a dictionary for yourself with a name and age, and print each value.
-2. [S] Add a `level` key and change the age.
-3. [B] Make a phrase book of five words and their meanings. Ask for a word and print its meaning, or "Not found".
-4. [B] Given scores for three people, print the name of the highest scorer.
-5. [B] Count how many times each word appears in a sentence.
-6. [C] Make a list of three student dictionaries and print the average age.
-7. [C] Use a set to print the unique letters in a word, in alphabetical order.
-8. [C] Invert a dictionary: given `{"a": 1, "b": 2}`, make `{1: "a", 2: "b"}`.
+1. (easy) Make a dictionary for yourself with a name and age, and print each value.
+2. (easy) Add a `level` key and change the age.
+3. (medium) Make a phrase book of five words and their meanings. Ask for a word and print its meaning, or "Not found".
+4. (medium) Given scores for three people, print the name of the highest scorer.
+5. (medium) Count how many times each word appears in a sentence.
+6. (hard) Make a list of three student dictionaries and print the average age.
+7. (hard) Use a set to print the unique letters in a word, in alphabetical order.
+8. (hard) Invert a dictionary: given `{"a": 1, "b": 2}`, make `{1: "a", 2: "b"}`.
 
-## Quick check
+## Check yourself
+
 1. What is the difference between a list and a dictionary?
 2. How do you avoid a `KeyError`?
 3. What does a set do with duplicates?
@@ -101,4 +93,7 @@ Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try e
 
 </details>
 
-Next: [Working with text](09-working-with-text.md)
+---
+Previous: [Functions](07-functions.md) | [Back to the course](README.md) | Next: [Working with text](09-working-with-text.md)
+
+Found a mistake, or something that isn't clear? [Tell us](https://github.com/Daves-Academy/courses/issues).

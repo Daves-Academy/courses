@@ -1,13 +1,5 @@
 # Lesson 3: Numbers and maths
 
-## What you'll learn
-- Use integers and floats.
-- Use `+ - * / // % **`.
-- Convert text to numbers with `int` and `float`.
-- Round numbers and format them neatly.
-
-## Learn
-
 Python has two main kinds of number. An **integer** (`int`) is a whole number like `7` or `-3`. A **float** is a number with a point, like `3.14`.
 
 #### The operators
@@ -52,25 +44,25 @@ The last line shows `0.30000000000000004`. Computers store floats in a way that 
 #### Shortcuts
 `score += 5` means `score = score + 5`. There are `-=`, `*=` and `/=` too.
 
-## Common mistakes
+## Watch out
 - Doing maths on text from `input`. `"5" + "5"` is `"55"`, not `10`.
 - Expecting `/` to give a whole number. It always gives a float; use `//` for a whole number.
 - Forgetting brackets, so `2 + 3 * 4` gives 14 when you meant 20.
 - Trusting float answers like `0.1 + 0.2` to be exact.
 
-## Practice
-Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try each one yourself before you look for help.
+## Try these
 
-1. [S] Run each operator example and check the results match the comments.
-2. [S] Ask for two whole numbers and print their total.
-3. [B] Ask for a price and a quantity, and print the total cost with two decimal places.
-4. [B] Turn 200 seconds into whole minutes and leftover seconds using `//` and `%`.
-5. [B] Ask for a temperature in Celsius and print it in Fahrenheit (multiply by 9, divide by 5, add 32).
-6. [C] Ask for a number of days and print how many whole weeks and spare days that is.
-7. [C] Find the average of three numbers typed in, rounded to one decimal place.
-8. [C] A bill is split between some friends. Ask for the total and the number of people, then print what each pays, rounded up to the next whole number (look up `math.ceil`).
+1. (easy) Run each operator example and check the results match the comments.
+2. (easy) Ask for two whole numbers and print their total.
+3. (medium) Ask for a price and a quantity, and print the total cost with two decimal places.
+4. (medium) Turn 200 seconds into whole minutes and leftover seconds using `//` and `%`.
+5. (medium) Ask for a temperature in Celsius and print it in Fahrenheit (multiply by 9, divide by 5, add 32).
+6. (hard) Ask for a number of days and print how many whole weeks and spare days that is.
+7. (hard) Find the average of three numbers typed in, rounded to one decimal place.
+8. (hard) A bill is split between some friends. Ask for the total and the number of people, then print what each pays, rounded up to the next whole number (look up `math.ceil`).
 
-## Quick check
+## Check yourself
+
 1. What is `7 // 2`?
 2. What is `7 % 2`?
 3. What is `"5" + "5"`?
@@ -85,4 +77,7 @@ Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try e
 
 </details>
 
-Next: [Making decisions](04-making-decisions.md)
+---
+Previous: [Variables and input](02-variables-and-input.md) | [Back to the course](README.md) | Next: [Making decisions](04-making-decisions.md)
+
+Found a mistake, or something that isn't clear? [Tell us](https://github.com/Daves-Academy/courses/issues).

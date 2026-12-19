@@ -1,13 +1,5 @@
 # Lesson 9: Working with text
 
-## What you'll learn
-- Slice and search strings.
-- Split, join and replace text.
-- Check what kind of characters a string holds.
-- Format output neatly.
-
-## Learn
-
 A string is a sequence of characters, so many list ideas work on it.
 
 #### Positions and slices
@@ -59,25 +51,25 @@ for letter in "hi!":
     print(letter)
 ```
 
-## Common mistakes
+## Watch out
 - Trying to change one letter: `word[0] = "J"` is an error. Build a new string.
 - Forgetting `find` returns `-1` for "not found", which is also a valid-looking number.
 - Confusing `split()` (a list out) with `join` (a string out).
 - Forgetting that capitals matter when searching.
 
-## Practice
-Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try each one yourself before you look for help.
+## Try these
 
-1. [S] Print the first and last letter of your name.
-2. [S] Print your name backwards.
-3. [B] Ask for a sentence and print how many words it has.
-4. [B] Ask for a word and say whether it is a palindrome (reads the same both ways).
-5. [B] Replace every space in a sentence with a dash.
-6. [C] Count the vowels and consonants in a sentence.
-7. [C] Write a function that turns `hello world` into `Hello World` without using `.title()`.
-8. [C] Write a simple Caesar cipher that shifts each letter forward by 3, wrapping `z` round to `c`, and leaves other characters alone.
+1. (easy) Print the first and last letter of your name.
+2. (easy) Print your name backwards.
+3. (medium) Ask for a sentence and print how many words it has.
+4. (medium) Ask for a word and say whether it is a palindrome (reads the same both ways).
+5. (medium) Replace every space in a sentence with a dash.
+6. (hard) Count the vowels and consonants in a sentence.
+7. (hard) Write a function that turns `hello world` into `Hello World` without using `.title()`.
+8. (hard) Write a simple Caesar cipher that shifts each letter forward by 3, wrapping `z` round to `c`, and leaves other characters alone.
 
-## Quick check
+## Check yourself
+
 1. What does `"Python"[1:4]` give?
 2. Can you change one letter of a string in place?
 3. What does `"a b".split()` give?
@@ -92,4 +84,7 @@ Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try e
 
 </details>
 
-Next: [Handling errors](10-handling-errors.md)
+---
+Previous: [Dictionaries and tuples](08-dictionaries-and-tuples.md) | [Back to the course](README.md) | Next: [Handling errors](10-handling-errors.md)
+
+Found a mistake, or something that isn't clear? [Tell us](https://github.com/Daves-Academy/courses/issues).

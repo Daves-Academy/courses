@@ -1,13 +1,5 @@
 # Lesson 14: Debugging and testing
 
-## What you'll learn
-- Find bugs methodically.
-- Use `print` and the debugger.
-- Write simple tests with `assert`.
-- Write code others can read.
-
-## Learn
-
 A **bug** is a mistake in code. Finding it is a skill you can learn.
 
 #### A method for finding bugs
@@ -52,25 +44,25 @@ IDLE has one: **Debug**, then **Debugger**. It lets you step through code one li
 - Add a comment when the reason isn't obvious.
 - Keep lines short and use blank lines between ideas.
 
-## Common mistakes
+## Watch out
 - Changing several things at once, so you don't know which fixed it.
 - Guessing instead of looking at the real values.
 - Testing only the easy case.
 - Leaving debug `print` lines in finished code.
 
-## Practice
-Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try each one yourself before you look for help.
+## Try these
 
-1. [S] Add a debug `print` to a loop of your own and read what it shows.
-2. [S] Write three `assert` lines to test `double(n)`.
-3. [B] Write tests for `is_prime(n)`: cases `0`, `1`, `2`, `9` and `13`.
-4. [B] Here is a bug: `for i in range(1, len(items)): print(items[i])` should print every item. Find and fix it.
-5. [B] Write a function `clamp(n, low, high)` and test it with five cases.
-6. [C] Write `reverse_words(sentence)` and test it with an empty string, one word and extra spaces.
-7. [C] Write tests that would have caught the leap-year mistake of thinking "divisible by 4" is enough.
-8. [C] Take any program you wrote earlier, add three `assert` tests and fix anything they find.
+1. (easy) Add a debug `print` to a loop of your own and read what it shows.
+2. (easy) Write three `assert` lines to test `double(n)`.
+3. (medium) Write tests for `is_prime(n)`: cases `0`, `1`, `2`, `9` and `13`.
+4. (medium) Here is a bug: `for i in range(1, len(items)): print(items[i])` should print every item. Find and fix it.
+5. (medium) Write a function `clamp(n, low, high)` and test it with five cases.
+6. (hard) Write `reverse_words(sentence)` and test it with an empty string, one word and extra spaces.
+7. (hard) Write tests that would have caught the leap-year mistake of thinking "divisible by 4" is enough.
+8. (hard) Take any program you wrote earlier, add three `assert` tests and fix anything they find.
 
-## Quick check
+## Check yourself
+
 1. What is the first step of debugging?
 2. What does `assert` do when the test is false?
 3. Why test awkward cases?
@@ -85,4 +77,7 @@ Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try e
 
 </details>
 
-Next: [Final project](15-final-project.md)
+---
+Previous: [Classes and objects](13-classes-and-objects.md) | [Back to the course](README.md) | Next: [Final project](15-final-project.md)
+
+Found a mistake, or something that isn't clear? [Tell us](https://github.com/Daves-Academy/courses/issues).

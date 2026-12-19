@@ -1,13 +1,5 @@
 # Lesson 15: Final project
 
-## What you'll learn
-- Plan a program in small steps.
-- Combine functions, lists, dictionaries, files and errors.
-- Test it on someone else.
-- Share it properly.
-
-## Learn
-
 You now know enough to build real programs. Pick one project and build it in stages. A small finished project beats a big unfinished one.
 
 #### Ideas
@@ -63,20 +55,20 @@ The last two lines mean "only start the game when this file is run directly". Th
 - It has a `README.md` that explains what it is and how to run it.
 - Someone else has tried it, and you didn't help them.
 
-## Common mistakes
+## Watch out
 - Starting too big. Cut features until the plan fits in a few weeks.
 - Writing everything before running anything. Run after every small step.
 - Saving data without handling a missing or damaged file.
 - Sharing code with secrets or real personal details inside it.
 
-## Practice
-Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try each one yourself before you look for help.
+## Try these
 
-1. [S] Choose a project and write one sentence about it.
-2. [B] List at least eight small steps, with must-haves marked.
-3. [C] Build the first three steps and show them to someone.
+1. (easy) Choose a project and write one sentence about it.
+2. (medium) List at least eight small steps, with must-haves marked.
+3. (hard) Build the first three steps and show them to someone.
 
-## Quick check
+## Check yourself
+
 1. Why build in small steps?
 2. What does `if __name__ == "__main__":` do?
 3. What should you do before sharing your code?
@@ -91,4 +83,7 @@ Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try e
 
 </details>
 
-Well done, you've finished Python.
+---
+Previous: [Debugging and testing](14-debugging-and-testing.md) | [Back to the course](README.md)
+
+Found a mistake, or something that isn't clear? [Tell us](https://github.com/Daves-Academy/courses/issues).

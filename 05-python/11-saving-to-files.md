@@ -1,13 +1,5 @@
 # Lesson 11: Saving to files
 
-## What you'll learn
-- Read and write text files.
-- Use `with` so files close properly.
-- Save and load lists and dictionaries with JSON.
-- Handle a missing file.
-
-## Learn
-
 Programs forget everything when they stop, unless they save it. Files let you keep data. Run these in an empty folder so you don't replace a file you need.
 
 #### Writing
@@ -65,25 +57,25 @@ print((folder / "x.txt").exists())
 ```
 Only open files you trust. Don't read or write outside your project folder.
 
-## Common mistakes
+## Watch out
 - Opening with `"w"` when you meant `"a"`, which wipes the file.
 - Forgetting that `read()` gives one big string, not a list of lines.
 - Not handling a missing file when the program first runs.
 - Forgetting `encoding="utf-8"`, which can garble emoji or accents on some computers.
 
-## Practice
-Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try each one yourself before you look for help.
+## Try these
 
-1. [S] Write two lines to a file and open it to look.
-2. [S] Read the file and print it.
-3. [B] Ask for a note and add it to the end of a notes file.
-4. [B] Print every line of a notes file with a number in front.
-5. [B] Write a function that returns the notes, or an empty list if the file doesn't exist.
-6. [C] Make a to-do list program that loads tasks from a JSON file, lets you add one, and saves again.
-7. [C] Count how many lines and words a text file has.
-8. [C] Save a high score: only replace it if the new score is bigger.
+1. (easy) Write two lines to a file and open it to look.
+2. (easy) Read the file and print it.
+3. (medium) Ask for a note and add it to the end of a notes file.
+4. (medium) Print every line of a notes file with a number in front.
+5. (medium) Write a function that returns the notes, or an empty list if the file doesn't exist.
+6. (hard) Make a to-do list program that loads tasks from a JSON file, lets you add one, and saves again.
+7. (hard) Count how many lines and words a text file has.
+8. (hard) Save a high score: only replace it if the new score is bigger.
 
-## Quick check
+## Check yourself
+
 1. What does mode `"w"` do?
 2. Why use `with open(...)`?
 3. What does JSON let you do?
@@ -98,4 +90,7 @@ Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try e
 
 </details>
 
-Next: [Modules and random numbers](12-modules-and-random-numbers.md)
+---
+Previous: [Handling errors](10-handling-errors.md) | [Back to the course](README.md) | Next: [Modules and random numbers](12-modules-and-random-numbers.md)
+
+Found a mistake, or something that isn't clear? [Tell us](https://github.com/Daves-Academy/courses/issues).

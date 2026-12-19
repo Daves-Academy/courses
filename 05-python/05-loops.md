@@ -1,13 +1,5 @@
 # Lesson 5: Loops
 
-## What you'll learn
-- Repeat code with `for` and `range`.
-- Repeat code with `while`.
-- Use `break` and `continue`.
-- Avoid loops that never end.
-
-## Learn
-
 A **loop** repeats code so you don't have to write it again and again.
 
 #### for and range
@@ -61,25 +53,25 @@ for row in range(1, 4):
     print()
 ```
 
-## Common mistakes
+## Watch out
 - Forgetting that `range(1, 4)` stops at 3, not 4.
 - A `while` loop that never changes the thing it tests, so it never stops.
 - Setting the total inside the loop, so it resets each time.
 - Not indenting the lines that should repeat.
 
-## Practice
-Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try each one yourself before you look for help.
+## Try these
 
-1. [S] Print the numbers 1 to 10.
-2. [S] Print the 7 times table up to 7 x 12.
-3. [B] Add up the numbers from 1 to 100.
-4. [B] Count down from 10 to 1, then print "Lift off!".
-5. [B] Print only the even numbers up to 20.
-6. [C] Print a right-angled triangle of stars, 5 rows tall.
-7. [C] Ask for a number and print its factors (the numbers that divide into it with no remainder).
-8. [C] Print the first 10 numbers of the Fibonacci sequence (1, 1, 2, 3, 5, 8, ...).
+1. (easy) Print the numbers 1 to 10.
+2. (easy) Print the 7 times table up to 7 x 12.
+3. (medium) Add up the numbers from 1 to 100.
+4. (medium) Count down from 10 to 1, then print "Lift off!".
+5. (medium) Print only the even numbers up to 20.
+6. (hard) Print a right-angled triangle of stars, 5 rows tall.
+7. (hard) Ask for a number and print its factors (the numbers that divide into it with no remainder).
+8. (hard) Print the first 10 numbers of the Fibonacci sequence (1, 1, 2, 3, 5, 8, ...).
 
-## Quick check
+## Check yourself
+
 1. What numbers does `range(2, 5)` give?
 2. What does `break` do?
 3. How do you stop a loop that never ends?
@@ -94,4 +86,7 @@ Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try e
 
 </details>
 
-Next: [Lists](06-lists.md)
+---
+Previous: [Making decisions](04-making-decisions.md) | [Back to the course](README.md) | Next: [Lists](06-lists.md)
+
+Found a mistake, or something that isn't clear? [Tell us](https://github.com/Daves-Academy/courses/issues).

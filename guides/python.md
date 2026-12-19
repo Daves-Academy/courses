@@ -3,7 +3,7 @@
 Python is a good first language. It's used for tools, games, websites and data.
 
 ## Set up
-1. Install Python from [python.org](https://www.python.org/downloads/). On Windows, tick **Add python.exe to PATH** if asked.
+1. Get Python 3 from [python.org](https://www.python.org/downloads/). On Windows this now installs the **Python install manager** (also in the Microsoft Store). Follow its questions, and say yes if it offers to add Python to your PATH. Older installers have an **Add python.exe to PATH** box: tick it. IDLE comes with Python.
 2. Open **IDLE**, choose File, New File, and save it as `main.py`.
 3. Press `F5` to run.
 

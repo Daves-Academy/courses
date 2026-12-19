@@ -2,7 +2,9 @@
 
 Free courses that start from zero. You don't need any experience.
 
-**Start here:** [Course 1: Computer and coding basics](01-computer-and-coding-basics/README.md)
+**New here?** Read [how to use these courses](START-HERE.md) first, then start with [Course 1: Computer and coding basics](01-computer-and-coding-basics/README.md)
+
+Not sure what a word means? See the [glossary](GLOSSARY.md).
 
 ## Language guides
 
@@ -30,4 +32,4 @@ Short first steps. You need a computer.
 | 8 | [Security and safe habits](08-security-and-safe-habits/README.md) | Ready |
 | 9 | [Final project](09-final-project/README.md) | Ready |
 
-Each lesson has three tasks: **Start here**, **Build it** and **Challenge**. Do as many as you like.
+Every lesson has goals, an explanation, common mistakes, graded practice (start here, build it, challenge) and a short quiz.

@@ -1,13 +1,5 @@
 # Lesson 6: Lists
 
-## What you'll learn
-- Store many values in a list.
-- Read, change, add and remove items.
-- Loop through a list.
-- Use slices and common list tools.
-
-## Learn
-
 A **list** holds several values in order, in square brackets.
 
 ```python
@@ -63,25 +55,25 @@ print(squares)
 ```
 This is called a **list comprehension**. It builds a list in one line.
 
-## Common mistakes
+## Watch out
 - Counting from 1 instead of 0. The first item is `[0]`.
 - Using `games[len(games)]`. That is one past the end; use `[-1]`.
 - Removing items from a list while looping over it, which skips items.
 - Assuming `sorted(x)` changes `x`. It gives a new list. `x.sort()` changes it.
 
-## Practice
-Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try each one yourself before you look for help.
+## Try these
 
-1. [S] Make a list of five foods and print the first and the last.
-2. [S] Add a food to the end and print how many there are now.
-3. [B] Ask for three names, store them in a list and print each one on its own line.
-4. [B] Print the biggest and smallest number in `[4, 19, 7, 2]`, without `max` or `min`.
-5. [B] Take a list of numbers and print only the ones above 10.
-6. [C] Reverse a list without using `reverse` or `[::-1]`.
-7. [C] Given `[3, 1, 3, 2, 1, 3]`, build a new list with the duplicates removed, keeping the order.
-8. [C] Make a list of the squares of the even numbers from 1 to 20, using a list comprehension.
+1. (easy) Make a list of five foods and print the first and the last.
+2. (easy) Add a food to the end and print how many there are now.
+3. (medium) Ask for three names, store them in a list and print each one on its own line.
+4. (medium) Print the biggest and smallest number in `[4, 19, 7, 2]`, without `max` or `min`.
+5. (medium) Take a list of numbers and print only the ones above 10.
+6. (hard) Reverse a list without using `reverse` or `[::-1]`.
+7. (hard) Given `[3, 1, 3, 2, 1, 3]`, build a new list with the duplicates removed, keeping the order.
+8. (hard) Make a list of the squares of the even numbers from 1 to 20, using a list comprehension.
 
-## Quick check
+## Check yourself
+
 1. What is the position of the first item?
 2. What does `games[-1]` give?
 3. What is the difference between `sorted(x)` and `x.sort()`?
@@ -96,4 +88,7 @@ Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try e
 
 </details>
 
-Next: [Functions](07-functions.md)
+---
+Previous: [Loops](05-loops.md) | [Back to the course](README.md) | Next: [Functions](07-functions.md)
+
+Found a mistake, or something that isn't clear? [Tell us](https://github.com/Daves-Academy/courses/issues).

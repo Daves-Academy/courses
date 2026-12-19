@@ -2,6 +2,16 @@
 
 From your first line to your own project. No experience needed. You need a computer with Python 3.
 
+**Before you start:** Course 1.
+
+**You need:** Python 3 from python.org.
+
+**How long:** about 11 hours, at roughly 45 minutes a lesson. Go at your own speed.
+
+**Stuck?** Read [how to use these courses](../START-HERE.md) and the [glossary](../GLOSSARY.md).
+
+## Lessons
+
 1. [Hello, Python](01-hello-python.md)
 2. [Variables and input](02-variables-and-input.md)
 3. [Numbers and maths](03-numbers-and-maths.md)
@@ -18,4 +28,3 @@ From your first line to your own project. No experience needed. You need a compu
 14. [Debugging and testing](14-debugging-and-testing.md)
 15. [Final project](15-final-project.md)
 
-Type code yourself rather than copying it. You'll learn faster. Each lesson has practice and a short quiz.

@@ -1,13 +1,5 @@
 # Lesson 4: Making decisions
 
-## What you'll learn
-- Use `if`, `elif` and `else`.
-- Compare values with `==`, `!=`, `<`, `>`, `<=` and `>=`.
-- Combine tests with `and`, `or` and `not`.
-- Understand indentation.
-
-## Learn
-
 A program becomes useful when it can choose what to do. `if` runs some code only when a test is true.
 
 ```python
@@ -70,25 +62,25 @@ if answer.lower() == "paris":
     print("Correct")
 ```
 
-## Common mistakes
+## Watch out
 - Writing `if x = 5`. Use `==` to compare.
 - Forgetting the colon `:` at the end of the `if`, `elif` or `else` line.
 - Inconsistent indentation. Use four spaces for each level.
 - Comparing `"5"` (text) with `5` (number). They are never equal; convert first.
 
-## Practice
-Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try each one yourself before you look for help.
+## Try these
 
-1. [S] Change the `score` in the example to see all three messages.
-2. [S] Ask for a number and say whether it is positive, negative or zero.
-3. [B] Ask for a secret word. Say "Access granted" or "Wrong word". It should accept any capitals.
-4. [B] Ask for an age and print "child" (under 13), "teenager" (13 to 19) or "adult".
-5. [B] Say whether a number is odd or even using `%`.
-6. [C] Ask for three numbers and print the biggest, without using `max`.
-7. [C] A leap year is divisible by 4, but not by 100 unless it is also divisible by 400. Write a program that tests a year.
-8. [C] Make a ticket price calculator: under 5 is free, 5 to 15 costs 6, 16 to 64 costs 10, and 65 or over costs 7.
+1. (easy) Change the `score` in the example to see all three messages.
+2. (easy) Ask for a number and say whether it is positive, negative or zero.
+3. (medium) Ask for a secret word. Say "Access granted" or "Wrong word". It should accept any capitals.
+4. (medium) Ask for an age and print "child" (under 13), "teenager" (13 to 19) or "adult".
+5. (medium) Say whether a number is odd or even using `%`.
+6. (hard) Ask for three numbers and print the biggest, without using `max`.
+7. (hard) A leap year is divisible by 4, but not by 100 unless it is also divisible by 400. Write a program that tests a year.
+8. (hard) Make a ticket price calculator: under 5 is free, 5 to 15 costs 6, 16 to 64 costs 10, and 65 or over costs 7.
 
-## Quick check
+## Check yourself
+
 1. What is the difference between `=` and `==`?
 2. What does `elif` mean?
 3. What is `not True`?
@@ -103,4 +95,7 @@ Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try e
 
 </details>
 
-Next: [Loops](05-loops.md)
+---
+Previous: [Numbers and maths](03-numbers-and-maths.md) | [Back to the course](README.md) | Next: [Loops](05-loops.md)
+
+Found a mistake, or something that isn't clear? [Tell us](https://github.com/Daves-Academy/courses/issues).

@@ -1,13 +1,5 @@
 # Lesson 13: Classes and objects
 
-## What you'll learn
-- Make your own types with classes.
-- Use `__init__`, attributes and methods.
-- Create several objects from one class.
-- Understand inheritance.
-
-## Learn
-
 A **class** is a plan for making **objects**. Each object keeps its own data (**attributes**) and can do things (**methods**).
 
 ```python
@@ -91,25 +83,25 @@ print(Dog("Rex").speak())
 #### When to use classes
 Use one when you have several things with the same kind of data and actions, like players, pets or accounts. For small scripts, functions are enough.
 
-## Common mistakes
+## Watch out
 - Forgetting `self` as the first parameter of a method.
 - Forgetting `self.` before an attribute, so you make a local variable instead.
 - Writing `Pet` (the class) when you meant `Pet("Miso")` (an object).
 - Making a huge class for a job a function could do.
 
-## Practice
-Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try each one yourself before you look for help.
+## Try these
 
-1. [S] Make a second pet and feed only one. Print both.
-2. [S] Add a `play` method to `Pet` that raises hunger by 1.
-3. [B] Write a `Rectangle` class with `width`, `height` and an `area` method.
-4. [B] Write a `Counter` class with `add` and `reset` methods.
-5. [B] Add a `__str__` method to `Pet`, then print a pet directly.
-6. [C] Write a `Player` class with health. A `hit(damage)` method lowers health but never below 0, and `is_alive()` returns a boolean.
-7. [C] Make a `Cat` class that inherits from `Animal` and says "Meow".
-8. [C] Write a `Stack` class with `push`, `pop` and `is_empty` methods, using a list inside it.
+1. (easy) Make a second pet and feed only one. Print both.
+2. (easy) Add a `play` method to `Pet` that raises hunger by 1.
+3. (medium) Write a `Rectangle` class with `width`, `height` and an `area` method.
+4. (medium) Write a `Counter` class with `add` and `reset` methods.
+5. (medium) Add a `__str__` method to `Pet`, then print a pet directly.
+6. (hard) Write a `Player` class with health. A `hit(damage)` method lowers health but never below 0, and `is_alive()` returns a boolean.
+7. (hard) Make a `Cat` class that inherits from `Animal` and says "Meow".
+8. (hard) Write a `Stack` class with `push`, `pop` and `is_empty` methods, using a list inside it.
 
-## Quick check
+## Check yourself
+
 1. What is a class?
 2. What does `self` mean?
 3. What does `__init__` do?
@@ -124,4 +116,7 @@ Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try e
 
 </details>
 
-Next: [Debugging and testing](14-debugging-and-testing.md)
+---
+Previous: [Modules and random numbers](12-modules-and-random-numbers.md) | [Back to the course](README.md) | Next: [Debugging and testing](14-debugging-and-testing.md)
+
+Found a mistake, or something that isn't clear? [Tell us](https://github.com/Daves-Academy/courses/issues).

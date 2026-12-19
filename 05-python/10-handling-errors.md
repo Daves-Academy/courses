@@ -1,13 +1,5 @@
 # Lesson 10: Handling errors
 
-## What you'll learn
-- Read a traceback and find the cause.
-- Catch errors with `try` and `except`.
-- Check input before using it.
-- Raise your own errors.
-
-## Learn
-
 Everyone gets errors. A good programmer reads them calmly. They come in two main kinds. A **syntax error** means Python can't understand the code. A **runtime error** happens while the program runs.
 
 #### Reading a traceback
@@ -69,25 +61,25 @@ def set_age(age):
 ```
 `finally` runs whatever happens, which is handy for cleaning up.
 
-## Common mistakes
+## Watch out
 - A bare `except:` that catches everything and hides the real problem.
 - Putting far too much inside `try`. Keep it to the line that can fail.
 - Catching an error and doing nothing, so the program continues with bad data.
 - Reading the first line of a traceback instead of the last.
 
-## Practice
-Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try each one yourself before you look for help.
+## Try these
 
-1. [S] Trigger a `ZeroDivisionError` and read the message.
-2. [S] Trigger a `NameError` by misspelling a variable, then fix it.
-3. [B] Ask for a whole number. If the typing isn't a whole number, print a friendly message instead of crashing.
-4. [B] Keep asking until the user types a whole number between 1 and 10.
-5. [B] Write `safe_divide(a, b)` that returns `None` when `b` is zero.
-6. [C] Write `read_age()` that keeps asking until it gets a valid age from 0 to 120, using your own `raise` and `except`.
-7. [C] Given a list, print the item at a position typed by the user, but handle `IndexError` and `ValueError`.
-8. [C] Write a short function with a deliberate bug, then find it by reading the traceback and add a fix.
+1. (easy) Trigger a `ZeroDivisionError` and read the message.
+2. (easy) Trigger a `NameError` by misspelling a variable, then fix it.
+3. (medium) Ask for a whole number. If the typing isn't a whole number, print a friendly message instead of crashing.
+4. (medium) Keep asking until the user types a whole number between 1 and 10.
+5. (medium) Write `safe_divide(a, b)` that returns `None` when `b` is zero.
+6. (hard) Write `read_age()` that keeps asking until it gets a valid age from 0 to 120, using your own `raise` and `except`.
+7. (hard) Given a list, print the item at a position typed by the user, but handle `IndexError` and `ValueError`.
+8. (hard) Write a short function with a deliberate bug, then find it by reading the traceback and add a fix.
 
-## Quick check
+## Check yourself
+
 1. Which line of a traceback do you read first?
 2. What does `ValueError` usually mean?
 3. Why avoid a bare `except:`?
@@ -102,4 +94,7 @@ Do them in order. [S] is start here, [B] is build it and [C] is challenge. Try e
 
 </details>
 
-Next: [Saving to files](11-saving-to-files.md)
+---
+Previous: [Working with text](09-working-with-text.md) | [Back to the course](README.md) | Next: [Saving to files](11-saving-to-files.md)
+
+Found a mistake, or something that isn't clear? [Tell us](https://github.com/Daves-Academy/courses/issues).
