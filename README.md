@@ -33,3 +33,7 @@ Short first steps. You need a computer.
 | 9 | [Final project](09-final-project/README.md) | Ready |
 
 Every lesson has goals, an explanation, common mistakes, graded practice (start here, build it, challenge) and a short quiz.
+
+## Licence
+
+[CC BY-NC-SA 4.0](LICENSE.md). Free to share and adapt with credit to Dave's Academy, not for sale.
