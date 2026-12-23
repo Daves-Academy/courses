@@ -1,5 +1,7 @@
 # HTML: first steps
 
+This is the short version. The [web pages course](../03-web-pages/README.md) goes much further.
+
 HTML describes what is on a web page, such as headings, text, links and pictures. It isn't a programming language.
 
 ## Set up

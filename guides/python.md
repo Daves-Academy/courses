@@ -1,5 +1,7 @@
 # Python: first steps
 
+This is the short version. There's a [full Python course](../05-python/README.md) with exercises.
+
 Python is a good first language. It's used for tools, games, websites and data.
 
 ## Set up

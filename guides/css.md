@@ -1,5 +1,7 @@
 # CSS: first steps
 
+This is the short version. The [web pages course](../03-web-pages/README.md) goes much further.
+
 CSS controls how a web page looks: colours, sizes and layout. Do the [HTML guide](html.md) first.
 
 ## Set up

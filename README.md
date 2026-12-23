@@ -8,7 +8,7 @@ Not sure what a word means? See the [glossary](GLOSSARY.md).
 
 ## Language guides
 
-Short first steps. You need a computer.
+Java, C#, C++ and Rust each have nine programs with things to try. Python, HTML and CSS are quick starts with links to the full courses.
 
 - [Python](guides/python.md)
 - [HTML](guides/html.md)
