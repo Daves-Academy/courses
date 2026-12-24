@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Split the bill</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 30rem; margin: 2rem auto; padding: 0 1rem; }
+    input, button { font: inherit; padding: .4rem; }
+  </style>
+</head>
+<body>
+  <h1>Split the bill</h1>
+  <p><label>Total <input id="total" type="number" min="0" step="0.01"></label></p>
+  <p><label>People <input id="people" type="number" min="1" step="1"></label></p>
+  <button id="go">Work it out</button>
+  <p id="out" role="status"></p>
+<script>
+  document.querySelector("#go").addEventListener("click", () => {
+    const total = Number(document.querySelector("#total").value);
+    document.querySelector("#out").textContent = total;
+  });
+</script>
+</body>
+</html>

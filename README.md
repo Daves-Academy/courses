@@ -8,6 +8,8 @@ Not sure what a word means? See the [glossary](GLOSSARY.md).
 
 **[Test yourself with the quiz](https://daves-academy.github.io/quiz/)**
 
+Want to build something? Try the [projects](projects/README.md).
+
 ## Language guides
 
 Java, C#, C++ and Rust each have nine programs with things to try. Python, HTML and CSS are quick starts with links to the full courses.
